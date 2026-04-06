@@ -5,7 +5,7 @@
 
 
 ## kimi cli
--llytdlp && llmpeg 将自然语言描述转换为ytdlp命令 和 FFmpeg命令  https://github.com/aresbit/llytdlp
+- llytdlp && llmpeg 将自然语言描述转换为ytdlp命令 和 FFmpeg命令  https://github.com/aresbit/llytdlp
 - kimicc，一键运行 Claude Code https://github.com/kaichen/kimicc
 
 ## kimi 项目
