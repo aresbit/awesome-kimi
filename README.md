@@ -1,5 +1,6 @@
 # awesome-kimi
-## kimi 周边
+## kimi
+- kimi-desktop-linux https://github.com/aresbit/kimi-desktop-linux
 - Kimi Code 额度告警三色墨水屏 https://github.com/aresbit/kimi-code-elink
 
 
