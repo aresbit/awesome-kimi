@@ -13,3 +13,4 @@
 - AgentFlow-Web-App 一键官网web app 复刻 https://github.com/aresbit/AgentFlow-Web-App
 - weixin-agent-c-sdk：可acp协议agent接入微信生态 https://github.com/aresbit/weixin-agent-c-sdk
 
+- https://github.com/aresbit/DualTranslate
